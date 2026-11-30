@@ -1,6 +1,6 @@
 # Docker
 
-The image builds the Astro static site with Node 26.12.1 and pnpm 12.15.0, then serves the generated files with nginx. Node and pnpm are build tools and are absent from the nginx runtime stage.
+The image builds the Astro static site with Node 26.13.1 and pnpm 12.23.0, then serves the generated files with nginx. Node and pnpm are build tools and are absent from the nginx runtime stage.
 
 ## Build and run
 

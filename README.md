@@ -6,7 +6,7 @@ Live: https://valentine-meme.pages.dev
 
 ## Development
 
-Use Node 26.12.1 and pnpm 12.15.0. Node 24.22.1 remains supported for Vercel hosting.
+Use Node 26.13.1 and pnpm 12.23.0. Node 24.22.3 remains supported for Vercel hosting.
 
 ```sh
 pnpm install --frozen-lockfile
