@@ -18,7 +18,7 @@ jobs:
   lint-and-format:
     strategy:
       matrix:
-        node: ['24.22.1', '26.12.1']
+        node: ['24.22.3', '26.13.1']
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 15
     name: Lint and Format Check
@@ -34,7 +34,7 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
         with:
-          version: 12.15.0
+          version: 12.23.0
 
       - name: Get pnpm store directory
         shell: bash
@@ -61,7 +61,7 @@ jobs:
   build:
     strategy:
       matrix:
-        node: ['24.22.1', '26.12.1']
+        node: ['24.22.3', '26.13.1']
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
     name: Build
@@ -77,7 +77,7 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
         with:
-          version: 12.15.0
+          version: 12.23.0
 
       - name: Get pnpm store directory
         shell: bash
@@ -110,7 +110,7 @@ jobs:
   type-check:
     strategy:
       matrix:
-        node: ['24.22.1', '26.12.1']
+        node: ['24.22.3', '26.13.1']
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 15
     name: TypeScript Type Check
@@ -126,7 +126,7 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
         with:
-          version: 12.15.0
+          version: 12.23.0
 
       - name: Get pnpm store directory
         shell: bash
