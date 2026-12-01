@@ -1,8 +1,9 @@
+import { defineConfig } from 'eslint/config';
 import astroPlugin from 'eslint-plugin-astro';
 import hooksPlugin from 'eslint-plugin-react-hooks';
 import tseslint from 'typescript-eslint';
 
-export default tseslint.config(
+export default defineConfig(
   {
     ignores: ['node_modules/**', 'dist/**', '.astro/**', '.vercel/**', 'build/**'],
   },
