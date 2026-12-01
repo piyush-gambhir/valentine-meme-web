@@ -1,10 +1,10 @@
 
-FROM node:26.13.1-alpine AS base
+FROM node:26.14.0-alpine AS base
 WORKDIR /app
 ENV PNPM_HOME=/pnpm
 ENV PATH="$PNPM_HOME:$PATH"
 RUN apk add --no-cache libc6-compat \
-  && npm install --global pnpm@12.23.0
+  && npm install --global pnpm@12.25.1
 
 FROM base AS deps
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml* ./
