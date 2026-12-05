@@ -27,11 +27,11 @@
     "@astrojs/react": "^7.1.9",
     "@astrojs/vercel": "^11.0.22",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "clsx": "^2.1.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "^3.7.1",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "uuid": "^14.0.3",
     "zod": "^4.6.7"
