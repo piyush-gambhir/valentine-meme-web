@@ -284,6 +284,8 @@ importers:
         specifier: npm:typescript@7.1.2
         version: typescript@7.1.2
 
+  apps/guide: {}
+
 packages:
 
   '@astrojs/astro2tsx@0.1.5':

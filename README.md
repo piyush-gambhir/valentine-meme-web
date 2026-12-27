@@ -36,3 +36,10 @@ Node 24 and 26 checks/builds pass. Full and production dependency audits report 
 Existing formatting debt was repaired in a separate mechanical commit. Verification confirmed the 90 Markdown documents preserve instructions, metadata and links, checked 493 fenced examples, and confirmed the application TSX AST is unchanged. No formatting gate was disabled. Obsolete ignored formatter options were removed.
 
 The existing release-age policy retains prettier-plugin-packagejson 3.0.2 until 3.0.3 is eligible. Existing lint warnings remain. Deployment stays manual, and no processing speedup was measured.
+
+## Guide workspace
+
+The development guide lives in [`apps/guide`](apps/guide). From the repository root, run
+`make guide-dev` for a local preview on port 3030 (Python 3 and npm), or
+`make guide-check` to check the scripts and links and build the static site in
+`apps/guide/.output` with Node.js. The guide has no runtime dependencies.
